@@ -43,7 +43,7 @@ Users should be able to:
 
 ### Screenshot
 
-![Project-Screenshot.png](starter-code/assets/images/Project-Screenshot.png)
+![Project-Screenshot.png](docs/assets/images/Project-Screenshot.png)
 
 ### Links
 
