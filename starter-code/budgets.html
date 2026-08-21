@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <title>| Personal finance app - Budgets |</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app">
+
+    <!-- ============ Sidebar (desktop) ============ -->
+    <nav class="sidebar" aria-label="Primary">
+      <div class="sidebar__logo">
+        <svg class="sidebar__logo-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="currentColor"/>
+          <circle cx="12" cy="12" r="3.5" fill="#201F24"/>
+        </svg>
+        <span class="sidebar__logo-word">Finance</span>
+      </div>
+
+      <ul class="sidebar__nav">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link" href="transactions.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="budgets.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link" href="recurring-bills.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+
+      <button class="sidebar__minimize" data-minimize-toggle aria-expanded="true">
+        <img src="./assets/images/icon-minimize-menu.svg" alt="" width="20" height="20">
+        <span>Minimize Menu</span>
+      </button>
+    </nav>
+
+    <!-- ============ Top tab bar (tablet) ============ -->
+    <nav class="tabbar" aria-label="Primary">
+      <ul class="tabbar__list">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link" href="transactions.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="budgets.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link" href="recurring-bills.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <!-- ============ Main content ============ -->
+    <main class="main" id="main-content">
+      <div class="page-header">
+        <h1 class="text-preset-1">Budgets</h1>
+        <button class="btn btn-primary" data-open-modal="modal-add-budget">+ Add New Budget</button>
+      </div>
+
+      <div class="budgets-page-grid">
+        <section class="card" aria-label="Spending summary">
+          <div class="budgets-body" style="flex-direction:column; gap:var(--space-300);">
+            <div class="donut-wrap">
+              <div class="donut" id="bg-donut">
+                <div class="donut__hole">
+                  <span class="donut__amount" id="bg-donut-amount">$0</span>
+                  <span class="donut__limit" id="bg-donut-limit">of $0 limit</span>
+                </div>
+              </div>
+            </div>
+            <div class="budgets-legend" id="bg-legend" style="width:100%;"></div>
+          </div>
+        </section>
+
+        <div class="budget-categories" id="bg-categories"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ============ Add New Budget modal ============ -->
+  <div class="modal-overlay" id="modal-add-budget">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="add-budget-title">
+      <div class="modal__header">
+        <h2 class="modal__title" id="add-budget-title">Add New Budget</h2>
+        <button class="modal__close" data-close-modal aria-label="Close">
+          <img src="./assets/images/icon-close-modal.svg" alt="Close" width="26" height="26">
+        </button>
+      </div>
+      <p class="modal__description">Choose a category to set a spending budget. These categories can help you monitor spending.</p>
+
+      <form novalidate id="form-add-budget">
+        <div class="field" style="margin-bottom:var(--space-200);">
+          <label class="field__label" for="add-budget-category">Budget Category</label>
+          <select class="field__control" id="add-budget-category">
+            <option>Entertainment</option><option>Bills</option><option>Groceries</option><option>Dining Out</option>
+            <option>Transportation</option><option>Personal Care</option><option>Education</option><option>Lifestyle</option>
+            <option>Shopping</option><option>General</option>
+          </select>
+        </div>
+        <div class="field" style="margin-bottom:var(--space-200);">
+          <label class="field__label" for="add-budget-max">Maximum Spend</label>
+          <div class="field__control--prefix-wrap">
+            <span class="field__prefix">$</span>
+            <input class="field__control" type="number" min="0" step="0.01" id="add-budget-max" placeholder="e.g. 250.00">
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:var(--space-300);">
+          <span class="field__label">Theme</span>
+          <div class="theme-grid" data-theme-grid="add">
+            <label class="theme-option" data-theme-option data-color="var(--color-green)" data-label="Green"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-green)"></span>Green</span><input type="radio" name="add-theme" checked></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-yellow)" data-label="Yellow"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-yellow)"></span>Yellow</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-cyan)" data-label="Cyan"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-cyan)"></span>Cyan</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-navy)" data-label="Navy"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-navy)"></span>Navy</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-red)" data-label="Red"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-red)"></span>Red</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-purple)" data-label="Purple"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-purple)"></span>Purple</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-turquoise)" data-label="Turquoise"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-turquoise)"></span>Turquoise</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-brown)" data-label="Brown"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-brown)"></span>Brown</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-magenta)" data-label="Magenta"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-magenta)"></span>Magenta</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-blue)" data-label="Blue"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-blue)"></span>Blue</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-navy-grey)" data-label="Navy Grey"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-navy-grey)"></span>Navy Grey</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-army-green)" data-label="Army Green"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-army-green)"></span>Army Green</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-pink)" data-label="Pink"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-pink)"></span>Pink</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-gold)" data-label="Gold"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-gold)"></span>Gold</span><input type="radio" name="add-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-orange)" data-label="Orange"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-orange)"></span>Orange</span><input type="radio" name="add-theme"></label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Add Budget</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ Edit Budget modal ============ -->
+  <div class="modal-overlay" id="modal-edit-budget">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="edit-budget-title">
+      <div class="modal__header">
+        <h2 class="modal__title" id="edit-budget-title">Edit Budget</h2>
+        <button class="modal__close" data-close-modal aria-label="Close">
+          <img src="./assets/images/icon-close-modal.svg" alt="Close" width="26" height="26">
+        </button>
+      </div>
+      <p class="modal__description">As your budgets change, feel free to update your spending limits.</p>
+
+      <form novalidate id="form-edit-budget">
+        <div class="field" style="margin-bottom:var(--space-200);">
+          <label class="field__label" for="edit-budget-category">Budget Category</label>
+          <select class="field__control" id="edit-budget-category">
+            <option>Entertainment</option><option>Bills</option><option>Groceries</option><option>Dining Out</option>
+            <option>Transportation</option><option>Personal Care</option><option>Education</option><option>Lifestyle</option>
+            <option>Shopping</option><option>General</option>
+          </select>
+        </div>
+        <div class="field" style="margin-bottom:var(--space-200);">
+          <label class="field__label" for="edit-budget-max">Maximum Spend</label>
+          <div class="field__control--prefix-wrap">
+            <span class="field__prefix">$</span>
+            <input class="field__control" type="number" min="0" step="0.01" id="edit-budget-max">
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:var(--space-300);">
+          <span class="field__label">Theme</span>
+          <div class="theme-grid" data-theme-grid="edit">
+            <label class="theme-option" data-theme-option data-color="var(--color-green)" data-label="Green"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-green)"></span>Green</span><input type="radio" name="edit-theme" checked></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-yellow)" data-label="Yellow"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-yellow)"></span>Yellow</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-cyan)" data-label="Cyan"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-cyan)"></span>Cyan</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-navy)" data-label="Navy"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-navy)"></span>Navy</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-red)" data-label="Red"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-red)"></span>Red</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-purple)" data-label="Purple"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-purple)"></span>Purple</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-turquoise)" data-label="Turquoise"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-turquoise)"></span>Turquoise</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-brown)" data-label="Brown"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-brown)"></span>Brown</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-magenta)" data-label="Magenta"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-magenta)"></span>Magenta</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-blue)" data-label="Blue"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-blue)"></span>Blue</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-navy-grey)" data-label="Navy Grey"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-navy-grey)"></span>Navy Grey</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-army-green)" data-label="Army Green"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-army-green)"></span>Army Green</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-pink)" data-label="Pink"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-pink)"></span>Pink</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-gold)" data-label="Gold"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-gold)"></span>Gold</span><input type="radio" name="edit-theme"></label>
+            <label class="theme-option" data-theme-option data-color="var(--color-orange)" data-label="Orange"><span class="theme-option__left"><span class="theme-option__swatch" style="background:var(--color-orange)"></span>Orange</span><input type="radio" name="edit-theme"></label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Save Changes</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ Delete Budget confirmation modal ============ -->
+  <div class="modal-overlay" id="modal-delete-budget">
+    <div class="modal modal--danger" role="alertdialog" aria-modal="true" aria-labelledby="delete-budget-title">
+      <div class="modal__header">
+        <h2 class="modal__title" id="delete-budget-title">Delete '<span data-name-slot>this budget</span>'?</h2>
+        <button class="modal__close" data-close-modal aria-label="Close">
+          <img src="./assets/images/icon-close-modal.svg" alt="Close" width="26" height="26">
+        </button>
+      </div>
+      <p class="modal__description">Are you sure you want to delete this budget? This action cannot be reversed, and all the data inside it will be removed forever.</p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn-destroy" data-confirm-delete>Yes, Confirm Deletion</button>
+        <button type="button" class="btn btn-secondary btn-block" data-close-modal>No, Go Back</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/page-budgets.js"></script>
+</body>
+</html>

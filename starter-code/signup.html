@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>| Personal finance app - Sign Up |</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#auth-main">Skip to content</a>
+
+    <div class="auth-shell">
+      <!-- ============ Dark header (tablet / mobile) ============ -->
+      <header class="auth-header">
+        <a class="auth-logo" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" fill="currentColor" />
+            <circle cx="12" cy="12" r="3.5" fill="#201F24" />
+          </svg>
+          <span>Finance</span>
+        </a>
+      </header>
+
+      <!-- ============ Illustrated sidebar (desktop) ============ -->
+      <div class="auth-sidebar-wrap">
+        <aside class="auth-sidebar">
+          <img
+            class="auth-sidebar__bg"
+            src="./assets/images/illustration-authentication.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="auth-sidebar__scrim" aria-hidden="true"></div>
+
+          <a class="auth-logo" href="index.html">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" fill="currentColor" />
+              <circle cx="12" cy="12" r="3.5" fill="#201F24" />
+            </svg>
+            <span>finance</span>
+          </a>
+
+          <div class="auth-sidebar__copy">
+            <h1>Keep track of your money and save for your future</h1>
+            <p>
+              Personal finance app puts you in control of your spending. Track
+              transactions, set budgets, and add to savings pots easily.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ============ Form ============ -->
+      <main class="auth-main" id="auth-main">
+        <div class="auth-modal">
+          <h2 class="auth-modal__title">Sign Up</h2>
+
+          <form novalidate id="form-signup">
+            <div class="auth-modal__fields">
+              <div class="field">
+                <label class="field__label" for="signup-name">Name</label>
+                <input
+                  class="field__control"
+                  type="text"
+                  id="signup-name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label class="field__label" for="signup-email">Email</label>
+                <input
+                  class="field__control"
+                  type="email"
+                  id="signup-email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label class="field__label" for="signup-password"
+                  >Create Password</label
+                >
+                <div class="field__control--suffix-wrap">
+                  <input
+                    class="field__control"
+                    type="password"
+                    id="signup-password"
+                    autocomplete="new-password"
+                    minlength="8"
+                    required
+                  />
+                  <button
+                    type="button"
+                    class="field__suffix-btn"
+                    data-password-toggle="signup-password"
+                    aria-label="Show password"
+                  >
+                    <svg viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                      <path
+                        d="M1 6s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5Z"
+                        stroke="#696868"
+                        stroke-width="1.3"
+                        stroke-linejoin="round"
+                      />
+                      <circle
+                        cx="8"
+                        cy="6"
+                        r="2"
+                        stroke="#696868"
+                        stroke-width="1.3"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <p class="auth-modal__hint">
+                  Passwords must be at least 8 characters
+                </p>
+              </div>
+            </div>
+
+            <div style="margin-top: var(--space-300)">
+              <button type="submit" class="btn btn-primary btn-block">
+                Create Account
+              </button>
+            </div>
+          </form>
+
+          <p class="auth-modal__footer">
+            Already have an account? <a href="login.html">Login</a>
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <title>| Personal finance app - Transactions |</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app">
+
+    <!-- ============ Sidebar (desktop) ============ -->
+    <nav class="sidebar" aria-label="Primary">
+      <div class="sidebar__logo">
+        <svg class="sidebar__logo-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="currentColor"/>
+          <circle cx="12" cy="12" r="3.5" fill="#201F24"/>
+        </svg>
+        <span class="sidebar__logo-word">Finance</span>
+      </div>
+
+      <ul class="sidebar__nav">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="transactions.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link" href="budgets.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link" href="recurring-bills.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+
+      <button class="sidebar__minimize" data-minimize-toggle aria-expanded="true">
+        <img src="./assets/images/icon-minimize-menu.svg" alt="" width="20" height="20">
+        <span>Minimize Menu</span>
+      </button>
+    </nav>
+
+    <!-- ============ Top tab bar (tablet) ============ -->
+    <nav class="tabbar" aria-label="Primary">
+      <ul class="tabbar__list">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="transactions.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link" href="budgets.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link" href="recurring-bills.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <!-- ============ Main content ============ -->
+    <main class="main" id="main-content">
+      <h1 class="main__title text-preset-1">Transactions</h1>
+
+      <div class="page-body">
+        <div class="filters-bar">
+          <div class="search-field">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="m14 14-2.9-2.9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <input type="search" id="tx-search" placeholder="Search transactions" aria-label="Search transactions">
+          </div>
+
+          <div class="filters-controls">
+            <div class="select-field">
+              <label for="tx-sort">Sort by</label>
+              <select id="tx-sort">
+                <option value="latest">Latest</option>
+                <option value="oldest">Oldest</option>
+                <option value="az">A to Z</option>
+                <option value="za">Z to A</option>
+                <option value="highest">Highest</option>
+                <option value="lowest">Lowest</option>
+              </select>
+            </div>
+            <div class="select-field">
+              <label for="tx-category">Category</label>
+              <select id="tx-category">
+                <option value="All Transactions">All Transactions</option>
+                <option>Entertainment</option><option>Bills</option><option>Groceries</option><option>Dining Out</option>
+                <option>Transportation</option><option>Personal Care</option><option>Education</option><option>Lifestyle</option>
+                <option>Shopping</option><option>General</option>
+              </select>
+            </div>
+            <button class="filter-mobile-btn" type="button" aria-label="Filters">
+              <img src="./assets/images/icon-filter-mobile.svg" alt="Filters" width="18" height="16">
+            </button>
+          </div>
+        </div>
+
+        <div class="tx-table-card card" style="padding-top:var(--space-300);">
+          <table class="tx-table" aria-describedby="tx-heading">
+            <caption id="tx-heading" style="position:absolute;left:-9999px;">All transactions</caption>
+            <thead>
+              <tr><th>Recipient / Sender</th><th>Category</th><th>Transaction Date</th><th>Amount</th></tr>
+            </thead>
+            <tbody id="tx-table-body"></tbody>
+          </table>
+          <div class="tx-cards" id="tx-cards"></div>
+        </div>
+
+        <nav class="pagination" aria-label="Transactions pagination">
+          <button class="pagination__nav" id="tx-prev" type="button">
+            <img src="./assets/images/icon-caret-left.svg" alt="" width="6" height="11">
+            <span>Prev</span>
+          </button>
+          <div class="pagination__pages" id="tx-pages"></div>
+          <button class="pagination__nav" id="tx-next" type="button">
+            <span>Next</span>
+            <img src="./assets/images/icon-caret-right.svg" alt="" width="6" height="11">
+          </button>
+        </nav>
+      </div>
+    </main>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/page-transactions.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <title>| Personal finance app - Recurring bills |</title>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="app">
+
+    <!-- ============ Sidebar (desktop) ============ -->
+    <nav class="sidebar" aria-label="Primary">
+      <div class="sidebar__logo">
+        <svg class="sidebar__logo-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="currentColor"/>
+          <circle cx="12" cy="12" r="3.5" fill="#201F24"/>
+        </svg>
+        <span class="sidebar__logo-word">Finance</span>
+      </div>
+
+      <ul class="sidebar__nav">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link" href="transactions.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link" href="budgets.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="recurring-bills.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+
+      <button class="sidebar__minimize" data-minimize-toggle aria-expanded="true">
+        <img src="./assets/images/icon-minimize-menu.svg" alt="" width="20" height="20">
+        <span>Minimize Menu</span>
+      </button>
+    </nav>
+
+    <!-- ============ Top tab bar (tablet) ============ -->
+    <nav class="tabbar" aria-label="Primary">
+      <ul class="tabbar__list">
+        <li><a class="nav-link" href="index.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Overview</span>
+        </a></li>
+        <li><a class="nav-link" href="transactions.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Transactions</span>
+        </a></li>
+        <li><a class="nav-link" href="budgets.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Budgets</span>
+        </a></li>
+        <li><a class="nav-link" href="pots.html">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Pots</span>
+        </a></li>
+        <li><a class="nav-link is-active" href="recurring-bills.html" aria-current="page">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span>Recurring Bills</span>
+        </a></li>
+      </ul>
+    </nav>
+
+    <!-- ============ Main content ============ -->
+    <main class="main" id="main-content">
+      <h1 class="main__title text-preset-1">Recurring Bills</h1>
+
+      <div class="bills-grid">
+        <div class="content-col">
+          <section class="card bills-total-card" aria-label="Total bills">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 3h9l3 3v15H6V3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 10h6M9 13h6M9 16h3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <p class="text-preset-4">Total Bills</p>
+            <p class="bills-total-card__value" id="bills-total-value">$0.00</p>
+          </section>
+
+          <section class="card bills-summary-card" aria-labelledby="bills-summary-heading">
+            <h2 class="card__title" id="bills-summary-heading">Summary</h2>
+            <div class="bill-summary-list" id="bills-summary-list"></div>
+          </section>
+        </div>
+
+        <section class="card bills-table-card" aria-label="All recurring bills">
+          <div class="filters-bar" style="max-width:none;">
+            <div class="search-field">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="m14 14-2.9-2.9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <input type="search" id="bills-search" placeholder="Search bills" aria-label="Search bills">
+            </div>
+            <div class="filters-controls">
+              <div class="select-field">
+                <label for="bills-sort">Sort by</label>
+                <select id="bills-sort">
+                  <option value="latest">Latest</option>
+                  <option value="oldest">Oldest</option>
+                  <option value="az">A to Z</option>
+                  <option value="za">Z to A</option>
+                  <option value="highest">Highest</option>
+                  <option value="lowest">Lowest</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <table class="bills-table">
+            <thead><tr><th>Bill Title</th><th>Due Date</th></tr></thead>
+            <tbody id="bills-table-body"></tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/page-recurring.js"></script>
+</body>
+</html>

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>| Personal finance app - Overview |</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="app">
+      <!-- ============ Sidebar (desktop) ============ -->
+      <nav class="sidebar" aria-label="Primary">
+        <div class="sidebar__logo">
+          <svg
+            class="sidebar__logo-mark"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="9" fill="currentColor" />
+            <circle cx="12" cy="12" r="3.5" fill="#201F24" />
+          </svg>
+          <span class="sidebar__logo-word">Finance</span>
+        </div>
+
+        <ul class="sidebar__nav">
+          <li>
+            <a class="nav-link is-active" href="index.html" aria-current="page">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Overview</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="transactions.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Transactions</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="budgets.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3a9 9 0 1 0 9 9h-9V3Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Budgets</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="pots.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 8V6a3 3 0 0 1 6 0v2"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span>Pots</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="recurring-bills.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6 3h9l3 3v15H6V3Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 10h6M9 13h6M9 16h3"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span>Recurring Bills</span>
+            </a>
+          </li>
+        </ul>
+
+        <button
+          class="sidebar__minimize"
+          data-minimize-toggle
+          aria-expanded="true"
+        >
+          <img
+            src="./assets/images/icon-minimize-menu.svg"
+            alt=""
+            width="20"
+            height="20"
+          />
+          <span>Minimize Menu</span>
+        </button>
+      </nav>
+
+      <!-- ============ Top tab bar (tablet) ============ -->
+      <nav class="tabbar" aria-label="Primary">
+        <ul class="tabbar__list">
+          <li>
+            <a class="nav-link is-active" href="index.html" aria-current="page">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h3v-5a2 2 0 0 1 2-2v0a2 2 0 0 1 2 2v5h3a1 1 0 0 0 1-1v-9"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Overview</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="transactions.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 8h13M13 4l4 4-4 4M20 16H7M11 20l-4-4 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Transactions</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="budgets.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3a9 9 0 1 0 9 9h-9V3Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M15 3.5A9 9 0 0 1 20.5 9H15V3.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Budgets</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="pots.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 8V6a3 3 0 0 1 6 0v2"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span>Pots</span>
+            </a>
+          </li>
+          <li>
+            <a class="nav-link" href="recurring-bills.html">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M6 3h9l3 3v15H6V3Z"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M9 10h6M9 13h6M9 16h3"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span>Recurring Bills</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- ============ Main content ============ -->
+      <main class="main" id="main-content">
+        <h1 class="main__title text-preset-1">Overview</h1>
+
+        <section class="summary" aria-label="Financial summary">
+          <div class="summary-card summary-card--balance">
+            <p class="summary-card__label">Current Balance</p>
+            <p class="summary-card__value" id="ov-balance">$0.00</p>
+          </div>
+          <div class="summary-card summary-card--income">
+            <p class="summary-card__label">Income</p>
+            <p class="summary-card__value" id="ov-income">$0.00</p>
+          </div>
+          <div class="summary-card summary-card--expenses">
+            <p class="summary-card__label">Expenses</p>
+            <p class="summary-card__value" id="ov-expenses">$0.00</p>
+          </div>
+        </section>
+
+        <div class="content">
+          <div class="content-col">
+            <section class="card" aria-labelledby="pots-heading">
+              <div class="card__header">
+                <h2 class="card__title" id="pots-heading">Pots</h2>
+                <a class="btn-tertiary" href="pots.html"
+                  >See Details
+                  <img
+                    src="./assets/images/icon-caret-down.svg"
+                    alt=""
+                    width="12"
+                    height="6"
+                  />
+                </a>
+              </div>
+              <div class="pots-preview">
+                <div class="pots-total-saved">
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path
+                      d="M6 8h12l-1 11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2L6 8Z"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M9 8V6a3 3 0 0 1 6 0v2"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <div class="pots-total-saved__figures">
+                    <span class="text-preset-4 text-grey-500">Total Saved</span>
+                    <span class="text-preset-1" id="ov-pots-total">$0</span>
+                  </div>
+                </div>
+                <div class="pots-grid" id="ov-pots-grid"></div>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="tx-heading">
+              <div class="card__header">
+                <h2 class="card__title" id="tx-heading">Transactions</h2>
+                <a class="btn-tertiary" href="transactions.html"
+                  >View All
+                  <img
+                    src="./assets/images/icon-caret-down.svg"
+                    alt=""
+                    width="12"
+                    height="6"
+                  />
+                </a>
+              </div>
+              <ul class="tx-list" id="ov-tx-list"></ul>
+            </section>
+          </div>
+
+          <div class="content-col">
+            <section
+              class="card"
+              aria-labelledby="budgets-heading"
+              style="flex: 1"
+            >
+              <div class="card__header">
+                <h2 class="card__title" id="budgets-heading">Budgets</h2>
+                <a class="btn-tertiary" href="budgets.html"
+                  >See Details
+                  <img
+                    src="./assets/images/icon-caret-down.svg"
+                    alt=""
+                    width="12"
+                    height="6"
+                  />
+                </a>
+              </div>
+              <div class="budgets-body">
+                <div class="donut-wrap">
+                  <div class="donut" id="ov-donut">
+                    <div class="donut__hole">
+                      <span class="donut__amount" id="ov-donut-amount">$0</span>
+                      <span class="donut__limit" id="ov-donut-limit"
+                        >of $0 limit</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="budgets-legend" id="ov-budgets-legend"></div>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="bills-heading">
+              <div class="card__header">
+                <h2 class="card__title" id="bills-heading">Recurring Bills</h2>
+                <a class="btn-tertiary" href="recurring-bills.html"
+                  >See Details
+                  <img
+                    src="./assets/images/icon-caret-down.svg"
+                    alt=""
+                    width="12"
+                    height="6"
+                  />
+                </a>
+              </div>
+              <div class="bill-summary-list" id="ov-bills-summary"></div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/page-overview.js"></script>
+  </body>
+</html>
