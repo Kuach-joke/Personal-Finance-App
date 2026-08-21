@@ -47,7 +47,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Coming soon when pushed to Github](https://your-solution-url.com)
+- Solution URL: [Github Live Url](https://kuach-joke.github.io/Personal-Finance-App/)
 - Live Site URL: [Coming soon once this project is Live](https://your-live-site-url.com)
 
 ## My process
