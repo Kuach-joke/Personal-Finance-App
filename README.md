@@ -47,7 +47,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Githuh Link](https://kuach-joke.github.io/Personal-Finance-App/)
+- Solution URL: [Github Link](https://kuach-joke.github.io/Personal-Finance-App/)
 - Live Site URL: [Live Link](https://finance.wizzoviz.dev/)
 
 ## My process
